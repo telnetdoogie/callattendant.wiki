@@ -83,7 +83,7 @@ For the below commands to run you'll need git installed.
 pip install callattendant@git+https://github.com/thess/callattendant
 
 # However, if you're not using the virtual environment, you must use "pip3" on the Pi
-pip install callattendant@git+https://github.com/thess/callattendant
+pip3 install callattendant@git+https://github.com/thess/callattendant
 ```
 Alternatively, if you don't have git installed or the above doesn't work, you can download the latest Python wheel and from [here](https://github.com/thess/callattendant/releases) and install using `pip install <file>`
 
