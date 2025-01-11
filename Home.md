@@ -75,15 +75,17 @@ your _PATH_ so that the system looks for python and its packages within this fol
 
 #### Install the Software
 Currently, the software is not available on [PyPI](https://pypi.org).
-Instead, you can download the lastest Python wheel and from [here](https://github.com/thess/callattendant/releases) and install using `pip install <file>`.
+
+For the below commands to run you'll need git installed.
 
 ```bash
 # Using the virtual environment you use "pip" to install the software
 pip install callattendant@git+https://github.com/thess/callattendant
 
 # However, if you're not using the virtual environment, you must use "pip3" on the Pi
-pip3 install callattendant-<latest-version-number>-py3-none-any.whl
+pip install callattendant@git+https://github.com/thess/callattendant
 ```
+Alternatively, if you don't have git installed or the above doesn't work, you can download the latest Python wheel and from [here](https://github.com/thess/callattendant/releases) and install using `pip install <file>`
 
 If you are not using a virtual environment, you may need to reboot or logoff/login to update the
 `$PATH` for your profile in order to find and use the `callattendant` command.
